@@ -10,6 +10,10 @@ second: '(?:\b[A-Z][a-z]+ )+\(([A-Z]{3,5})\)'
 exceptions:
   - VG
   - MCP
+  - JWE
+  - CORS
+  - TTL
+  - PEM
   - WSDL
   - SOAP
   - ACL
