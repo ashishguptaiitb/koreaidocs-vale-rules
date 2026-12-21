@@ -8,145 +8,145 @@ first: '\b([A-Z]{3,5})\b'
 second: '(?:\b[A-Z][a-z]+ )+\(([A-Z]{3,5})\)'
 # ... with the exception of these:
 exceptions:
-  - VG
-  - MCP
-  - JWE
-  - CORS
-  - TTL
-  - PEM
-  - WSDL
-  - SOAP
-  - ACL
-  - NLU
   - ABL
-  - AND
-  - CSAT
-  - CRM
-  - SAP
-  - OCR
-  - KPI
-  - SAML
-  - RFQ
-  - ICV
-  - NLP
-  - RFQ
+  - ACL
   - AED
-  - USA
-  - UAE
-  - USD
-  - RAG
-  - GPT
-  - URL
-  - ISO
-  - ERP
-  - LLM
+  - AMP
+  - AND
+  - ANI
+  - APAC
   - API
   - ASP
+  - ASR
+  - AVG
+  - AWS
+  - CCAI
+  - CCP
+  - CHECK
+  - CLEAR
   - CLI
+  - CORS
+  - COUNT
+  - CPS
   - CPU
+  - CRM
+  - CSAT
   - CSS
   - CSV
+  - CVV
   - DEBUG
+  - DID
+  - DNS
   - DOM
   - DPI
+  - DSCP
+  - DTMF
+  - ERP
   - FAQ
+  - FLOW
+  - FQDN
+  - GATHER
   - GCC
   - GDB
+  - GDPR
   - GET
+  - GOAL
+  - GPT
   - GPU
   - GTK
   - GUI
+  - HITL
   - HTML
   - HTTP
   - HTTPS
+  - ICV
   - IDE
+  - ISO
   - JAR
   - JSON
   - JSX
+  - JWE
+  - JWT
+  - KPI
   - LESS
   - LLDB
+  - LLM
+  - LOG
+  - MAX
+  - MCP
+  - MFA
+  - MIN
+  - MODE
+  - MPLS
+  - NAT
   - NET
+  - NLP
+  - NLU
+  - NOT
   - NOTE
   - NVDA
+  - OCR
+  - OOTB
+  - OPUS
   - OSS
   - PATH
+  - PCI
+  - PCMA
+  - PCMU
   - PDF
+  - PEM
   - PHP
   - POST
+  - RACL
+  - RAG
   - RAM
   - REPL
+  - RFQ
+  - RFQ
   - RSA
+  - RTP
+  - SAML
+  - SAP
+  - SAY
   - SCM
   - SCSS
   - SDK
+  - SLA
+  - SMS
+  - SOAP
+  - SQL
   - SQL
   - SSH
   - SSL
+  - SSML
+  - SSO
+  - STUN
+  - SUM
   - SVG
   - TBD
   - TCP
+  - THEN
+  - TLS
   - TODO
+  - TTL
+  - TURN
+  - UAE
+  - UDP
   - URI
   - URL
+  - URL
+  - USA
   - USB
+  - USD
   - UTF
+  - VDN
+  - VG
+  - VOICE
+  - VPN
+  - WITH
+  - WSDL
+  - WSS
   - XML
   - XSS
   - YAML
   - ZIP
-  - SSO
-  - CCAI
-  - NOT
-  - APAC
-  - HITL
-  - UDP
-  - FQDN
-  - TLS
-  - RTP
-  - WSS
-  - DTMF
-  - ANI
-  - OPUS
-  - PCMA
-  - PCMU
-  - VPN
-  - NAT
-  - STUN
-  - TURN
-  - AWS
-  - CPS
-  - CCP
-  - MFA
-  - SQL
-  - DSCP
-  - MPLS
-  - DID
-  - DNS
-  - ASR
-  - SLA
-  - JWT
-  - RACL
-  - GDPR
-  - AVG
-  - COUNT
-  - SUM
-  - MAX
-  - MIN
-  - MODE
-  - OOTB
-  - AMP
-  - THEN
-  - SSML
-  - VOICE
-  - VDN
-  - PCI
-  - GOAL
-  - FLOW
-  - GATHER
-  - CLEAR
-  - CHECK
-  - LOG
-  - CVV
-  - WITH
-  - SAY
-  
